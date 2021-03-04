@@ -36,4 +36,8 @@ The objective of the game consists on the following, the players are a group of 
 ## Index:
 
 ***
-
+1. [Art](https://github.com/Alejandromo125/DeltaSquad/wiki/Art)
+2. [Audio](https://github.com/Alejandromo125/DeltaSquad/wiki/Audio)
+3. [Design](https://github.com/Alejandromo125/DeltaSquad/wiki/Design)
+4. [General Analysis](https://github.com/Alejandromo125/DeltaSquad/wiki/General-analysis)
+5. [UI](https://github.com/Alejandromo125/DeltaSquad/wiki/Ui)
