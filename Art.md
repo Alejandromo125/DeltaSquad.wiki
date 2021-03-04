@@ -1,9 +1,9 @@
 # Page Content:
 
 ***
-1. [Mood Analysis]()
-2. [Sprites]()
-3. [Level Art]()
+1. [Mood Analysis](https://github.com/Alejandromo125/DeltaSquad/wiki/Art#mood-analysis)
+2. [Sprites](https://github.com/Alejandromo125/DeltaSquad/wiki/Art#sprites)
+3. [Level Art](https://github.com/Alejandromo125/DeltaSquad/wiki/Art#level-art)
 
 ##  Mood Analysis:
 
