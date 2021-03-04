@@ -24,13 +24,17 @@ The objective of the game consists on the following, the players are a group of 
 ## Members:
 
 ***
-### Oriol:
+### Oriol Via Porcar:
+* 
 * [Guerra22](https://github.com/guerra22)
-### Albert:
+### Albert Ramisa Cebrian:
+* 
 * [Taks7](https://github.com/Taks7)
-### Álvaro:
+### Álvaro Milla Cano:
+* 
 * [mrmile](https://github.com/mrmile)
-### Alejandro:
+### Alejandro Martín Ortega:
+* 
 * [Alejandromo125](https://github.com/Alejandromo125)
 
 ## Index:
