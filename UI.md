@@ -35,6 +35,13 @@ After that you will get into the game.
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817360335006597120/Mercs1.d.jpg)
 
+While advancing in the game you will encounter messages that will tell you with what you can interact or where to go.
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817361037648461834/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817361122842902528/unknown.png)
+
+
 
 
 
