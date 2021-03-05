@@ -73,13 +73,13 @@ If any stat is shown with an X it's that it can appear in any stage as it is ran
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss1.png)|HARRIER JET|10000|             |1|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss2.png)|SIEGE TANK|20000|             |2|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss3.png)|SCORPION|30000|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss4.png)|BATTLESHIP|40000|             |4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss5.png)|ENEMY SUPPLY LANE|50000|             |5|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss6.png)|MISSILE LAUNCHER|60000|             |6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss7.png)|HERCULES|100000|             |7|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss1.png)|HARRIER JET|10000|Small Jet that shoots in a V shape|1|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss2.png)|SIEGE TANK|20000|The first phase shoots missiles that target the player, the second phase the tank starts moving up and down while using flamethrowers simultaneously|2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss3.png)|SCORPION|30000|It has two turrets that aim for the player, after defeating the first phase,it will deploy enemies while shooting the player|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss4.png)|BATTLESHIP|40000|The first phase consists on bursts of bombs thorwn at the player, after defeating the first phase, the ship attacks using a flamethrower|4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss5.png)|ENEMY SUPPLY LANE|50000|The fight consists on a train throwing missiles at the player, while moving in an upwards direction, meanwhile missiles are thrown at the player, little bursts of flames come from the sides of the train|5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss6.png)|MISSILE LAUNCHER|60000|Throws missiles constantly to the player during all the combat.|6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss7.png)|HERCULES|100000|Two turrets shoot continuously at the player during all the combat|7|
 
 
 
