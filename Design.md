@@ -48,10 +48,10 @@ If any stat is shown with an X it means that it can appear in any stage as it is
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|200|Attacks the player with normal attacks and grenades|1/2/4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|100|Attacks the player with normal attacks and grenades|3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|100|Attacks the player with normal attacks and grenades|5|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|150|Attacks the player with normal attacks and grenades|6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER 1|200|Attacks the player with normal attacks and grenades|1/2/4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER 2|100|Attacks the player with normal attacks and grenades|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER 3|100|Attacks the player with normal attacks and grenades|5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER 4|150|Attacks the player with normal attacks and grenades|6|
 |![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|200|Spawns from the water and attacks the player in a hand to hand way|4|
 |![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|200|Attacks the player using a rocket launcher|3/4/5/6|
 |![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|500|Throws grenades to the player and runs away in their vehicle|2|
@@ -87,9 +87,17 @@ If any stat is shown with an X it means that it can appear in any stage as it is
 
 ***
 The gameplay of Mercs is really simple, your objective in every level is to advance through the map following an arrow that shows you the way every time you clear a zone of the map itself, in conclusion your objective is to clean the zone from all the enemies that are in it and advanceto the next one, till you get to the final boss of the level.
+
+![](http://www.hardcoregaming101.net/wp-content/uploads/2018/09/mercs-06.png)
+![](http://www.hardcoregaming101.net/wp-content/uploads/2018/09/mercs-02.png)
+![](http://www.hardcoregaming101.net/wp-content/uploads/2018/09/mercs-15.png)
+![](http://www.hardcoregaming101.net/wp-content/uploads/2018/09/mercs-compare-arcade.png)
 ##  Controls:
 
 ***
 The controls consist of an eight-directional joystick and two buttons. The buttons are the normal attack, which can be modified with some of the power-ups listed before, and the Megacrush Attack, which consists on a big explosion that can clear from enemies the part that is visible for the player of the level that he is in.
 There is also the possibility of piloting enemy vehicles, this is done by getting near those vehicles once the pilot is killed, you will automatically jump to the vehicle and control it.
+
+
+![](https://i.pinimg.com/736x/0b/80/a3/0b80a3b7d7575dea21b49e87fe25844d.jpg)
 
