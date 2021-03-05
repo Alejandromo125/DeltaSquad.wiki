@@ -48,25 +48,25 @@ Every entity in the game will be shown in the following charts, and alongside a 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|BOAT RIDER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|GUNNER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|LANDMINE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|TURRET|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|ARTILLERY|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|ARMY JEEP|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|TRUCK|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|ARMORED PERSONNEL CARRIERS|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|FORKLIFT|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|BATTLE TANKS|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|GUARDTOWER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|FIGHTER PLANE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|200|             |1/2/4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|100|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|100|             |5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|150|             |6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|200|             |4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|200|             |3/4/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|500|             |2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|BOAT RIDER|500|             |4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|GUNNER|500|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|LANDMINE|0|             |5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|TURRET|500|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|ARTILLERY|1000|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|ARMY JEEP|1000|             |2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|TRUCK|1000|             |5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|ARMORED PERSONNEL CARRIERS|5000|             |3/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|FORKLIFT|500|             |6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|BATTLE TANKS|1000|             |2/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|GUARDTOWER|1000|             |2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|FIGHTER PLANE|2000|             |6|
 
 ### Bosses:
 
