@@ -18,30 +18,30 @@ The argument of Mercs is the following, you take place in a rescue mission, your
 
 ***
 Every entity in the game will be shown in the following charts, and alongside a litte description and some statistics about the item or enemy shown, there will be extra information about in which stage those entities are found.
-
+If any stat is shown with an X it's that it can appear in any stage as it is random.
 ### Items:
 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|GRENADE LAUNCHER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|VITALITY GAUGE UP|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|CRATE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|CANNON|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|JEEP|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|SPEEDBOAT|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|TANK|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|HAMBURGER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|MEDAL|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|SPINACH|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|CHICKEN|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|BARBECUE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|MEDICINE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|GRENADE LAUNCHER|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|VITALITY GAUGE UP|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|CRATE|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|CANNON|0|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|JEEP|0|             |2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|SPEEDBOAT|0|             |4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|TANK|0|             |2/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|HAMBURGER|500|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|MEDAL|1000|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|SPINACH|2000|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|CHICKEN|3000|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|BARBECUE|5000|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|MEDICINE|0|             |X|
 
 ### Enemies:
 
@@ -73,20 +73,23 @@ Every entity in the game will be shown in the following charts, and alongside a 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss1.png)|HARRIER JET|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss2.png)|SIEGE TANK|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss3.png)|SCORPION|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss4.png)|BATTLESHIP|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss5.png)|ENEMY SUPPLY LANE|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss6.png)|MISSILE LAUNCHER|         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/boss7.png)|HERCULES|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss1.png)|HARRIER JET|10000|             |1|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss2.png)|SIEGE TANK|20000|             |2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss3.png)|SCORPION|30000|             |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss4.png)|BATTLESHIP|40000|             |4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss5.png)|ENEMY SUPPLY LANE|50000|             |5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss6.png)|MISSILE LAUNCHER|60000|             |6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss7.png)|HERCULES|100000|             |7|
 
 
 
 ##  Gameplay:
 
 ***
+The gameplay of Mercs is really simple, your objective in every level is to advance through the map following an arrow that shows you the way every time you clear a zone of the map itself, in conclusion your objective is to clean the zone from all the enemies that are in it and advanceto the next one, till you get to the final boss of the level.
 ##  Controls:
 
 ***
+The controls consist of an eight-directional joystick and two buttons. The buttons are the normal attack, which can be modified with some of the power-ups listed before, and the Megacrush Attack, which consists on a big explosion that can clear from enemies the part that is visible for the player of the level that he is in.
+There is also the possibility of piloting enemy vehicles, this is done by getting near those vehicles once the pilot is killed, you will automatically jump to the vehicle and control it.
 
