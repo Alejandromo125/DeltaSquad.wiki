@@ -49,10 +49,11 @@ When engaiging a boss faight you will get the life of the boss under the player 
 
 ![](https://media.discordapp.net/attachments/816329086033068149/817361983438716948/unknown.png)
 
-After defeating the boss you will get the game result and get eladed to the next mission, if there are more than one player the ebst one will show up in the end.
+After defeating the boss you will get the game result and get eladed to the next mission.
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817362697456451614/unknown.png)
 
+![](https://cdn.discordapp.com/attachments/816329086033068149/817363581728587826/unknown.png)
 
 
 
