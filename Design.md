@@ -24,24 +24,25 @@ If any stat is shown with an X it's that it can appear in any stage as it is ran
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|GRENADE LAUNCHER|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|VITALITY GAUGE UP|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|CRATE|0|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|CANNON|0|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|JEEP|0|             |2|
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|SPEEDBOAT|0|             |4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|TANK|0|             |2/5/6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|HAMBURGER|500|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|MEDAL|1000|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|SPINACH|2000|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|CHICKEN|3000|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|BARBECUE|5000|             |X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|MEDICINE|0|             |X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|0|The weapon's firepower is increased, up to a maximum of 10 levels.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|0|The players' most powerful weapon that blasts the entire screen, but ammo is limited.
+A single Megacrush will annihilate the strongest enemy.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|0|A well-balanced, universal power weapon with rapid-fire capability.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|0|Wide radius attack weapon with dispersed damage capability.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|0|Projects a stream of fire. Hold the button down for a continuous flame.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|GRENADE LAUNCHER|0|Massive attack power. Fires a shell that explodes with a great blast radius.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|VITALITY GAUGE UP|0|A valuable upgrade that increases your maximum Vitality Gauge by 8 points.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|CRATE|0|Common item stash. Bust it open to reveal its weapon or item contents.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|CANNON|0|Mounted turret that the player can use once it kills the enemy that controls it|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|JEEP|0|Vehicle that the player can use once he kills the enemies that occupy it|2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|SPEEDBOAT|0|Vehicle that the player can use once he kills the enemies that occupy it |4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|TANK|0|Vehicle that the player can use once he kills the enemies that occupy it|2/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|HAMBURGER|500|Restores a bit of health|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|MEDAL|1000|Gives a thousand points once it's collected|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|SPINACH|2000|Restores health|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|CHICKEN|3000|Restores health|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|BARBECUE|5000|Restores health|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|MEDICINE|0|Restores health completely|X|
 
 ### Enemies:
 
