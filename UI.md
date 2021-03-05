@@ -16,6 +16,19 @@ In the begining, the fhirst thing we will see i'ts the waiting screen, wich will
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817052030068719626/unknown.png)
 
+In case you do not start the game the game will reproduce a gamplay of a random level of the game.
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817052420949409842/unknown.png)
+
+When started you will get to a short explanation of the story.
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817052592374153276/unknown.png)
+
+After that you will get into the game.
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817052657046913024/unknown.png)
+
+
 
 ***
 ##  Spritesheet of all the UI elements:
