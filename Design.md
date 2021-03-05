@@ -18,7 +18,7 @@ The argument of Mercs is the following, you take place in a rescue mission, your
 
 ***
 Every entity in the game will be shown in the following charts, and alongside a litte description and some statistics about the item or enemy shown, there will be extra information about in which stage those entities are found.
-If any stat is shown with an X it's that it can appear in any stage as it is random.
+If any stat is shown with an X it means that it can appear in any stage as it is random.
 ### Items:
 
 ***
@@ -48,25 +48,25 @@ If any stat is shown with an X it's that it can appear in any stage as it is ran
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|200|             |1/2/4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|100|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|100|             |5|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|150|             |6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|200|             |4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|200|             |3/4/5/6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|500|             |2|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|BOAT RIDER|500|             |4|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|GUNNER|500|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|LANDMINE|0|             |5|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|TURRET|500|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|ARTILLERY|1000|             |3|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|ARMY JEEP|1000|             |2|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|TRUCK|1000|             |5|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|ARMORED PERSONNEL CARRIERS|5000|             |3/5/6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|FORKLIFT|500|             |6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|BATTLE TANKS|1000|             |2/5/6|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|GUARDTOWER|1000|             |2|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|FIGHTER PLANE|2000|             |6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|200|Attacks the player with normal attacks and grenades|1/2/4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|100|Attacks the player with normal attacks and grenades|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|100|Attacks the player with normal attacks and grenades|5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|150|Attacks the player with normal attacks and grenades|6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|200|Spawns from the water and attacks the player in a hand to hand way|4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|200|Attacks the player using a rocket launcher|3/4/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|500|Throws grenades to the player and runs away in their vehicle|2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|BOAT RIDER|500|Attacks the player while escaping using the boat|4|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|GUNNER|500|Attacks using the cannon item |3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|LANDMINE|0|Explodes if the player enters in contact with it|5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|TURRET|500|Attacks the player at sighta|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|ARTILLERY|1000|Attacks the player using both of it's cannons|3|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|ARMY JEEP|1000|Attacks the player with it's single turret, it also can deploy enemies|2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|TRUCK|1000|Tries to run over the player|5|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|ARMORED PERSONNEL CARRIERS|5000|Attacks the player with bullets and deploys enemies|3/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|FORKLIFT|500|Tries to run over the player|6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|BATTLE TANKS|1000|Attacks the player using the tank|2/5/6|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|GUARDTOWER|1000|Two turrets attack the player from the guardtower|2|
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|FIGHTER PLANE|2000|Attacks the player using a minigun that is attached to the front of the plane itself|6|
 
 ### Bosses:
 
