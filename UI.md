@@ -33,7 +33,7 @@ After that you will get into the game.
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817355742184603649/unknown.png)
 
-![](https://cdn.discordapp.com/attachments/816329086033068149/817359596137742376/Mercs1.d.jpg)
+![](https://media.discordapp.net/attachments/816329086033068149/817360335006597120/Mercs1.d.jpg?width=396&height=670)
 
 
 
