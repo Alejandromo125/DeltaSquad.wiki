@@ -24,60 +24,64 @@ Every entity in the game will be shown in the following charts, and alongside a 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/gun_grenade.png)|GRENADE LAUNCHER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_vital.png)|VITALITY GAUGE UP|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_crate.png)|CRATE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_cannon.png)|CANNON|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_jeep.png)|JEEP|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_boat.png)|SPEEDBOAT|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/vehicle_tank.png)|TANK|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_burger.png)|HAMBURGER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medal.png)|MEDAL|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_spinach.png)|SPINACH|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_chicken.png)|CHICKEN|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_meat.png)|BARBECUE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_medkit.png)|MEDICINE|         |             |         |
 
 ### Enemies:
 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc3.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank2.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|               |         |             |         |
-|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|SOLDIER1|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|SOLDIER2|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|SOLDIER3|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|SOLDIER4|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|MARINE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|CANNONEER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|BIKE RIDER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|BOAT RIDER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|GUNNER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|LANDMINE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|TURRET|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|ARTILLERY|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|ARMY JEEP|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|TRUCK|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|ARMORED PERSONNEL CARRIERS|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|FORKLIFT|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|BATTLE TANKS|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|GUARDTOWER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|FIGHTER PLANE|         |             |         |
 
 ### Bosses:
 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|           |               |         |             |         |
-|           |               |         |             |         |
-|           |               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss1.png)|HARRIER JET|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss2.png)|SIEGE TANK|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss3.png)|SCORPION|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss4.png)|BATTLESHIP|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss5.png)|ENEMY SUPPLY LANE|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss6.png)|MISSILE LAUNCHER|         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/boss7.png)|HERCULES|         |             |         |
+
+
 
 ##  Gameplay:
 
