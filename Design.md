@@ -48,9 +48,28 @@ Every entity in the game will be shown in the following charts, and alongside a 
 ***
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
-|           |               |         |             |         |
-|           |               |         |             |         |
-|           |               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier1.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier2.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier3.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_soldier4.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_marine.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bazooka.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_bike.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_boat.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_cannon.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_mine.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_turret.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_artillery.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jeep.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_truck.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc1.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_apc3.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_forklift.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank1.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tank2.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_tower.png)|               |         |             |         |
+|![](http://www.arcadequartermaster.com/capcom/mercs/enemy_jet.png)|               |         |             |         |
+
 ### Bosses:
 
 ***
