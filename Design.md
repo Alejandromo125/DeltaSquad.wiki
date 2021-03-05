@@ -25,8 +25,7 @@ If any stat is shown with an X it's that it can appear in any stage as it is ran
 | Sprites   | Name          | Points  | Description |Stage    |
 |-----------|:-------------:|:-------:|:-----------:|---------|
 |![](http://www.arcadequartermaster.com/capcom/mercs/item_pow.png)|POWER-UP|0|The weapon's firepower is increased, up to a maximum of 10 levels.|X|
-|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|0|The players' most powerful weapon that blasts the entire screen, but ammo is limited.
-A single Megacrush will annihilate the strongest enemy.|X|
+|![](http://www.arcadequartermaster.com/capcom/mercs/item_mega.png)|MEGACRUSH|0|The players' most powerful weapon that blasts the entire screen, but ammo is limited a single Megacrush will annihilate the strongest enemy.|X|
 |![](http://www.arcadequartermaster.com/capcom/mercs/gun_rifle.png)|ASSAULT RIFLE|0|A well-balanced, universal power weapon with rapid-fire capability.|X|
 |![](http://www.arcadequartermaster.com/capcom/mercs/gun_shot.png)|SHOTGUN|0|Wide radius attack weapon with dispersed damage capability.|X|
 |![](http://www.arcadequartermaster.com/capcom/mercs/gun_flame.png)|FLAMETHROWER|0|Projects a stream of fire. Hold the button down for a continuous flame.|X|
