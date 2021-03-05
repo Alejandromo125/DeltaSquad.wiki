@@ -41,10 +41,6 @@ While advancing in the game you will encounter messages that will tell you with 
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817361122842902528/unknown.png)
 
-When you die, if you have extra lives you will get these mesage to let you put more cons to gain extra lifes or to leave the game.
-
-![](https://cdn.discordapp.com/attachments/816329086033068149/817361682623889418/unknown.png)
-
 When engaiging a boss faight you will get the life of the boss under the player scores.
 
 ![](https://media.discordapp.net/attachments/816329086033068149/817361983438716948/unknown.png)
@@ -55,6 +51,9 @@ After defeating the boss you will get the game result and get eladed to the next
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817363581728587826/unknown.png)
 
+When you die, if you have extra lives you will get these mesage to let you put more cons to gain extra lifes or to leave the game.
+
+![](https://cdn.discordapp.com/attachments/816329086033068149/817361682623889418/unknown.png)
 
 
 
