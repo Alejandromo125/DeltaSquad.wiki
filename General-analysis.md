@@ -43,6 +43,7 @@ Of all the consoles where you can play Mercs we used the technical profile of Ca
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxGGQHiH-NMpQbVwT-xjHqQfAcFED1xH4rqw&usqp=CAU)
 ![](https://donnierock.files.wordpress.com/2019/10/z80.jpg)
+
 _Motorola 68000 and Zilog Z80 respectively_
 
 * **PPU**: 192KB of VRAM plus 16KB of CACHE RAM.
@@ -62,11 +63,11 @@ _Mercs arcade cabinet_
 ##  History of the game:
 ***
 
-Mercs was developed and published by Capcom for the arcades in March 2 1990. The Japanese company Capcom is a video game developer, it has created very popular franchises like Resident Evil, Monster Hunter, Street Fighter , Devil May Cry etc. Established in 1979, it has become an international enterprise with subsidiaries in North America, Europe and Japan. 
+Mercs was developed and published by Capcom for the arcades in March 2 1990. The Japanese company Capcom is a video game developer that has created very popular franchises like Resident Evil, Monster Hunter, Street Fighter , Devil May Cry etc. Established in 1979, it has become an international enterprise with subsidiaries in North America, Europe and Japan. 
 
 ![](http://www.blogcdn.com/www.joystiq.com/media/2008/05/capcom-logo_490.jpg)
 
 Commando, the predecessor of Mercs, was a great success in its domestic and recreational versions, so it greatly influenced titles that followed. Mercs was the sequel for its Capcom Play System, recreational board  that incorporated new features such as the ability to play up to 3 simultaneous players, the use of vehicles such as cars or the ability to control a machine gun nest. Mercs was quite popular for its graphics, which had huge objects as final enemies and detailed scenarios, in addition to moving vertically you could also move horizontally. 
 After its launch U.S Gold published conversions developed by Tiertex for western computers, such as Amstrad CPC, Atari ST, Commodore 64, Commodore Amiga or Spectrum. 
-Developed by a Californian studio, Backbone Entertainment, in 2008 its sequel Wolf of the Battlefield: Commando 3 released for xbox 360 and Playstation 3, wich completed the trilogy of this saga.
+Developed by a Californian studio, Backbone Entertainment, in 2008 its sequel Wolf of the Battlefield: Commando 3 was released for xbox 360 and Playstation 3, wich completed the trilogy of this saga.
 
