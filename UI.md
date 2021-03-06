@@ -26,7 +26,7 @@ When started you will get to a short explanation of the story.
 
 After that they introduce the characters.
 
-![](https://discord.com/channels/706315207676264460/816329086033068149/817354913776271430)
+![](https://cdn.discordapp.com/attachments/816329086033068149/817354913121304596/unknown.png)
 
 
 After that you will get into the game.
