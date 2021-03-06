@@ -15,11 +15,10 @@
 Mercs is a top-down run and gun arcade game, which means that the character or characters fights usually on foot. Run and gun games like this use side and vertical scrolling, they also use isometric projection – is a method for visually representing three dimensional objects in two dimensions – and it also features multidirectional movement. 
 The genre’s origins come from Space Invaders, a videogame developed in 1978 in Japan. The game introduced features like giving the player a number of lives or making the enemy return fire at the protagonist.
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/4/45/Mercs_Screenshot.png/220px-Mercs_Screenshot.png)
 ![](http://2.bp.blogspot.com/-rQN8bLyHrXU/U6ySD56v8vI/AAAAAAAAJUA/fIcHWTKU-kk/s1600/mercsscreen1.png)
 ![](https://videogamecritic.com/images/extras/reviews/superretrocade/mercs.png)
 ![](https://i0.wp.com/www.webxprs.com/blogpunisher/wp-content/uploads/2010/10/mercs8.gif?fit=224%2C384&ssl=1)
-![](https://steemitimages.com/DQmTY9HuFWqAkbd4hKECSwbersAGTLvZa6jcuKHGGtNhbpt/7.png)
+
 ##  Similar Games:
 ***
 * **Comando**: It’s the predecessor of Mercs and they have huge similarities. It was released in 1985 by Capcom. The player takes control of a soldier named Super Joe, who starts by being dropped off in a jungle by helicopter, just like as Mercs. Super Joe has an assault rifle with unlimited ammunition and a limited number of grenades. He can shot in any direction he faces, but the grenades can only be shot to the top screen, this combat gameplay is the basis of what we see in Mercs. Curiously in Comando you don’t really have an ending, instead after successfully completing the eight stages the game loops back to the beginning, so there is no real ending as such.
@@ -55,7 +54,19 @@ _Motorola 68000 and Zilog Z80 respectively_
 * **Tile size**: 8x8, 16x16, 32x32 with up to 16 colours.
 * **Tile maps**: 3 maps of 512x512, 1024x1024 and 2048x2048.
 
+![](https://images.launchbox-app.com/feb40666-aabc-44f2-ab8b-d93324297708.png)
+
+_Mercs arcade cabinet_
+
 
 ##  History of the game:
-
 ***
+
+Mercs was developed and published by Capcom for the arcades in March 2 1990. The Japanese company Capcom is a video game developer, it has created very popular franchises like Resident Evil, Monster Hunter, Street Fighter , Devil May Cry etc. Established in 1979, it has become an international enterprise with subsidiaries in North America, Europe and Japan. 
+
+![](http://www.blogcdn.com/www.joystiq.com/media/2008/05/capcom-logo_490.jpg)
+
+Commando, the predecessor of Mercs, was a great success in its domestic and recreational versions, so it greatly influenced titles that followed. Mercs was the sequel for its Capcom Play System, recreational board  that incorporated new features such as the ability to play up to 3 simultaneous players, the use of vehicles such as cars or the ability to control a machine gun nest. Mercs was quite popular for its graphics, which had huge objects as final enemies and detailed scenarios, in addition to moving vertically you could also move horizontally. 
+After its launch U.S Gold published conversions developed by Tiertex for western computers, such as Amstrad CPC, Atari ST, Commodore 64, Commodore Amiga or Spectrum. 
+Developed by a Californian studio, Backbone Entertainment, in 2008 its sequel Wolf of the Battlefield: Commando 3 released for xbox 360 and Playstation 3, wich completed the trilogy of this saga.
+
