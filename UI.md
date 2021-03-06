@@ -55,7 +55,11 @@ When you die, if you have extra lives you will get these mesage to let you put m
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817361682623889418/unknown.png)
 
+When you do not puta  coin in the machin you will get a GAME OVER.
 
+When you finish all the game you will get the credits and the leaderboard of the best players of that arcade.
+
+![](https://cdn.discordapp.com/attachments/772508360514732043/817741164039897098/unknown.png)
 
 
 ***
