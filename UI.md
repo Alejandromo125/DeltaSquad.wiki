@@ -9,9 +9,6 @@
 
 ##  Workflow of menus:
 
-***
-##  HUD Analysis:
-
 In the begining, the fhirst thing we will see i'ts the waiting screen, wich will stay until you start it.
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817052030068719626/unknown.png)
@@ -32,6 +29,9 @@ After that they introduce the characters.
 After that you will get into the game.
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817355742184603649/unknown.png)
+
+***
+##  HUD Analysis:
 
 ![](https://cdn.discordapp.com/attachments/816329086033068149/817360335006597120/Mercs1.d.jpg)
 
