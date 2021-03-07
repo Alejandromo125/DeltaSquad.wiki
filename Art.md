@@ -10,6 +10,8 @@
 ***
 ##  Sprites:
 
+![Player 1 SpriteSheet](/Art/Sprites/player1.png)
+
 ***
 ##  Level Art:
 
