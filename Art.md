@@ -7,8 +7,14 @@
 
 ##  Mood Analysis:
 
+Mercs is a warlike science fiction videogame. Its art recreates battlefields where the enemy soldiers entrench waiting for you to get close and attack. This can be easily deduced by the high amount of soldiers going aroung with weapons and the presence of tanks and turrets (those last can only be seen in advanced levels).
+
+What gives makes this warlike game a science fiction ambience is how the main character (the player) is able to survive alone to all of the attacking troops and the advanced technology of some of them.
+
 ***
 ##  Sprites:
+
+Here is a list of the sprites needed to make level 1:
 
 Player 1
 
@@ -32,6 +38,10 @@ Boss
 
 ***
 ##  Level Art:
+
+
+
+Here is a list of the tileset maps needed to make level 1:
 
 Level 1 Map
 
