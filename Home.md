@@ -25,7 +25,7 @@ The objective of the game consists on the following, the players are a group of 
 
 ***
 ### Oriol Via Porcar:
-* Quality Asurance
+* Quality Assurance
 * [Guerra22](https://github.com/guerra22)
 ### Albert Ramisa Cebrian:
 * Designer
