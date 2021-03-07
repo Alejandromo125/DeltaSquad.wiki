@@ -25,16 +25,16 @@ The objective of the game consists on the following, the players are a group of 
 
 ***
 ### Oriol Via Porcar:
-* 
+* Quality Asurance
 * [Guerra22](https://github.com/guerra22)
 ### Albert Ramisa Cebrian:
-* 
+* Designer
 * [Taks7](https://github.com/Taks7)
 ### Álvaro Milla Cano:
-* 
+* Programmer
 * [mrmile](https://github.com/mrmile)
 ### Alejandro Martín Ortega:
-* 
+* Artist and Team Leader
 * [Alejandromo125](https://github.com/Alejandromo125)
 
 ## Index:
