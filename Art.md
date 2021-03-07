@@ -10,7 +10,17 @@
 ***
 ##  Sprites:
 
-![Player 1 SpriteSheet](/Art/Sprites/player1.png)
+![Player 1](/Art/Sprites/player1.png)
+![Player 1](https://github.com/Alejandromo125/DeltaSquad/blob/main/Art/Sprites/player1.png)
+
+![Enemy](/Art/Sprites/soldier.png)
+![Enemy](https://github.com/Alejandromo125/DeltaSquad/blob/main/Art/Sprites/soldier.png)
+
+![Items and effects](/Art/Sprites/items.png)
+![Items and effects](https://github.com/Alejandromo125/DeltaSquad/blob/main/Art/Sprites/items.png)
+
+![Boss](/Art/Sprites/Boss.png)
+![Boss](https://github.com/Alejandromo125/DeltaSquad/blob/main/Art/Sprites/Boss.png)
 
 ***
 ##  Level Art:
