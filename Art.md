@@ -39,7 +39,7 @@ Boss
 ***
 ##  Level Art:
 
-Level 1 is a natural landscape. You start at a beach, traverse a little palm tree forest, and arrive at a rocky mountain terrain while fighting against the enemy troops. You finally cross a bridge and arrive at a cliff from where the first boss (a war jet) emerges.
+Level 1 is a natural landscape with a few wooden houses, from wich I can deduce that it is suposed to be an improvised military camp. You start at a beach, traverse a little palm tree forest, and arrive at a rocky mountain terrain while fighting against the enemy troops. You finally cross a bridge and arrive at a cliff from where the first boss (a war jet) emerges.
 
 Here is a list of the tileset maps needed to make level 1:
 
